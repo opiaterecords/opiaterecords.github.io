@@ -11,7 +11,21 @@
    "stock": 3,
    "bg": "#ebe4d4",
    "img": true,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "2026",
+   "tracks": [
+    "Tipping Point",
+    "I Don't Care",
+    "Hey God?!",
+    "Let There Be Shred",
+    "Puppet Parade",
+    "Another Bad Day",
+    "Made to Kill",
+    "Obey The Call",
+    "I Am War",
+    "The Last Note",
+    "Ride The Lightning (Bonus Track)"
+   ]
   },
   {
    "id": 2,
@@ -23,7 +37,21 @@
    "stock": 3,
    "bg": "#0c1b2a",
    "img": true,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "2026",
+   "tracks": [
+    "Tipping Point",
+    "I Don't Care",
+    "Hey God?!",
+    "Let There Be Shred",
+    "Puppet Parade",
+    "Another Bad Day",
+    "Made to Kill",
+    "Obey The Call",
+    "I Am War",
+    "The Last Note",
+    "Ride The Lightning (Bonus Track)"
+   ]
   },
   {
    "id": 3,
@@ -35,7 +63,21 @@
    "stock": 3,
    "bg": "#e4dfda",
    "img": true,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "2026",
+   "tracks": [
+    "Tipping Point",
+    "I Don't Care",
+    "Hey God?!",
+    "Let There Be Shred",
+    "Puppet Parade",
+    "Another Bad Day",
+    "Made to Kill",
+    "Obey The Call",
+    "I Am War",
+    "The Last Note",
+    "Ride The Lightning (Bonus Track)"
+   ]
   },
   {
    "id": 4,
@@ -47,7 +89,22 @@
    "stock": 2,
    "bg": "#281e25",
    "img": true,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "2013",
+   "tracks": [
+    "Honeymoon Avenue",
+    "Baby I",
+    "Right There",
+    "Tattooed Heart",
+    "Lovin' It",
+    "Piano",
+    "Daydreamin'",
+    "The Way",
+    "You’ll Never Know",
+    "Almost Is Never Enough",
+    "Popular Song",
+    "Better Left Unsaid"
+   ]
   },
   {
    "id": 5,
@@ -59,7 +116,22 @@
    "stock": 3,
    "bg": "#ead6df",
    "img": true,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "2019",
+   "tracks": [
+    "imagine",
+    "needy",
+    "NASA",
+    "bloodline",
+    "fake smile",
+    "bad idea",
+    "make up",
+    "ghostin",
+    "in my head",
+    "7 rings",
+    "thank u, next",
+    "break up with your girlfriend, i'm bored"
+   ]
   },
   {
    "id": 6,
@@ -71,7 +143,22 @@
    "stock": 4,
    "bg": "#2a1830",
    "img": true,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "2014",
+   "tracks": [
+    "Intro",
+    "Problem",
+    "One Last Time",
+    "Why Try",
+    "Break Free",
+    "Best Mistake",
+    "Be My Baby",
+    "Break Your Heart Right Back",
+    "Love Me Harder",
+    "Just A Little Bit Of Your Heart",
+    "Hands On Me",
+    "My Everything"
+   ]
   },
   {
    "id": 7,
@@ -83,7 +170,16 @@
    "stock": 4,
    "bg": "#e5e1d6",
    "img": true,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "1976",
+   "tracks": [
+    "Station to Station",
+    "Golden Years",
+    "Word on a Wing",
+    "TVC15",
+    "Stay",
+    "Wild Is the Wind"
+   ]
   },
   {
    "id": 8,
@@ -95,7 +191,20 @@
    "stock": 2,
    "bg": "#1c1526",
    "img": true,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "2025",
+   "tracks": [
+    "Peacefield",
+    "Lachryma",
+    "Satanized",
+    "Guiding Lights",
+    "De Profundis Borealis",
+    "Cenotaph",
+    "Missilia Amori",
+    "Marks Of The Evil One",
+    "Umbra",
+    "Excelsis"
+   ]
   },
   {
    "id": 9,
@@ -107,7 +216,20 @@
    "stock": 1,
    "bg": "#dce3cf",
    "img": true,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "2015",
+   "tracks": [
+    "Spirit",
+    "From The Pinnacle To The Pit",
+    "Cirice",
+    "Spöksonat",
+    "He Is",
+    "Mummy Dust",
+    "Majesty",
+    "Devil Church",
+    "Absolution",
+    "Deus In Absentia"
+   ]
   },
   {
    "id": 10,
@@ -119,7 +241,24 @@
    "stock": 4,
    "bg": "#152836",
    "img": true,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "2022",
+   "tracks": [
+    "Intro 404",
+    "DISCIPLE",
+    "CHOKE",
+    "ANIMOSITY",
+    "MONEY",
+    "AMOUR",
+    "EVOLVE",
+    "ERROR",
+    "Z",
+    "23",
+    "KOOL AID KIDS",
+    "REVENANT",
+    "MARTIRIO",
+    "Breathe"
+   ]
   },
   {
    "id": 11,
@@ -131,7 +270,25 @@
    "stock": 1,
    "bg": "#d6dfe6",
    "img": true,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "2025",
+   "tracks": [
+    "Sexo, Violencia y Llantas",
+    "Reliquia",
+    "Divinize",
+    "Porcelana",
+    "Mio Cristo Piange Diamanti",
+    "Berghain",
+    "La Perla",
+    "Mundo Nuevo",
+    "De Madrugá",
+    "Dios Es Un Stalker",
+    "La Yugular",
+    "Sauvignon Blanc",
+    "La Rumba Del Perdón",
+    "Memória",
+    "Magnolias"
+   ]
   },
   {
    "id": 12,
@@ -143,7 +300,22 @@
    "stock": 2,
    "bg": "#2e150c",
    "img": true,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "2000",
+   "tracks": [
+    "The Hollow",
+    "Magdalena",
+    "Rose",
+    "Judith",
+    "Orestes",
+    "3 Libras",
+    "Sleeping Beauty",
+    "Thomas",
+    "Renholdër",
+    "Thinking Of You",
+    "Breña",
+    "Over"
+   ]
   },
   {
    "id": 13,
@@ -155,7 +327,27 @@
    "stock": 3,
    "bg": "#d7e1d6",
    "img": true,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "2025",
+   "tracks": [
+    "NUEVAYoL",
+    "VOY A LLeVARTE PA PR",
+    "BAILE INoLVIDABLE",
+    "PERFuMITO NUEVO",
+    "WELTiTA",
+    "VeLDÁ",
+    "EL CLúB",
+    "KETU TeCRÉ",
+    "BOKeTE",
+    "KLOuFRENS",
+    "TURiSTA",
+    "CAFé CON RON",
+    "PIToRRO DE COCO",
+    "LO QUE LE PASÓ A HAWAii",
+    "EoO",
+    "DtMF",
+    "LA MuDANZA"
+   ]
   },
   {
    "id": 14,
@@ -167,7 +359,21 @@
    "stock": 0,
    "bg": "#d9d4cc",
    "img": false,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "2021",
+   "tracks": [
+    "brutal",
+    "traitor",
+    "drivers license",
+    "1 step forward, 3 steps back",
+    "deja vu",
+    "good 4 u",
+    "enough for you",
+    "happier",
+    "jealousy, jealousy",
+    "favorite crime",
+    "hope ur ok"
+   ]
   },
   {
    "id": 15,
@@ -179,7 +385,22 @@
    "stock": 3,
    "bg": "#ebd7e0",
    "img": true,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "2024",
+   "tracks": [
+    "Taste",
+    "Please Please Please",
+    "Good Graces",
+    "Sharpest Tool",
+    "Coincidence",
+    "Bed Chem",
+    "Espresso",
+    "Dumb & Poetic",
+    "Slim Pickins",
+    "Juno",
+    "Lie To Girls",
+    "Don’t Smile"
+   ]
   },
   {
    "id": 16,
@@ -191,7 +412,24 @@
    "stock": 3,
    "bg": "#10271a",
    "img": true,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "2019",
+   "tracks": [
+    "!!!!!!!",
+    "bad guy",
+    "xanny",
+    "you should see me in a crown",
+    "all the good girls go to hell",
+    "wish you were gay",
+    "when the party's over",
+    "8",
+    "my strange addiction",
+    "bury a friend",
+    "ilomilo",
+    "listen before i go",
+    "i love you",
+    "goodbye"
+   ]
   },
   {
    "id": 17,
@@ -203,7 +441,18 @@
    "stock": 0,
    "bg": "#d9d4cc",
    "img": false,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "1986",
+   "tracks": [
+    "Battery",
+    "Master Of Puppets",
+    "The Thing That Should Not Be",
+    "Welcome Home (Sanitarium)",
+    "Disposable Heroes",
+    "Leper Messiah",
+    "Orion",
+    "Damage, Inc."
+   ]
   },
   {
    "id": 18,
@@ -215,7 +464,21 @@
    "stock": 1,
    "bg": "#471634",
    "img": true,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "2025",
+   "tracks": [
+    "my mind is a mountain",
+    "locked club",
+    "ecdysis",
+    "infinite source",
+    "souvenir",
+    "cXz",
+    "i think about you all the time",
+    "milk of the madonna",
+    "cut hands",
+    "metal dream",
+    "departing the body"
+   ]
   },
   {
    "id": 19,
@@ -239,7 +502,23 @@
    "stock": 1,
    "bg": "#292017",
    "img": true,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "2003",
+   "tracks": [
+    "Foreword",
+    "Don't Stay",
+    "Somewhere I Belong",
+    "Lying from You",
+    "Hit the Floor",
+    "Easier to Run",
+    "Faint",
+    "Figure.09",
+    "Breaking the Habit",
+    "From the Inside",
+    "Nobody's Listening",
+    "Session",
+    "Numb"
+   ]
   },
   {
    "id": 21,
@@ -251,7 +530,22 @@
    "stock": 2,
    "bg": "#e4dbca",
    "img": true,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "1990",
+   "tracks": [
+    "Cowboys from Hell",
+    "Primal Concrete Sledge",
+    "Psycho Holiday",
+    "Heresy",
+    "Cemetery Gates",
+    "Domination",
+    "Shattered",
+    "Clash with Reality",
+    "Medicine Man",
+    "Message in Blood",
+    "The Sleep",
+    "The Art of Shredding"
+   ]
   },
   {
    "id": 22,
@@ -263,7 +557,19 @@
    "stock": 1,
    "bg": "#3c0f12",
    "img": true,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "2026",
+   "tracks": [
+    "Risk It All",
+    "Cha Cha Cha",
+    "I Just Might",
+    "God Was Showing Off",
+    "Why You Wanna Fight?",
+    "On My Soul",
+    "Something Serious",
+    "Nothing Left",
+    "Dance With Me"
+   ]
   },
   {
    "id": 23,
@@ -275,7 +581,20 @@
    "stock": 2,
    "bg": "#281412",
    "img": true,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "2018",
+   "tracks": [
+    "Ashes",
+    "Rats",
+    "Faith",
+    "See The Light",
+    "Miasma",
+    "Dance Macabre",
+    "Pro Memoria",
+    "Witch Image",
+    "Helvetesfönster",
+    "Life Eternal"
+   ]
   },
   {
    "id": 24,
@@ -287,7 +606,16 @@
    "stock": 2,
    "bg": "#251e0f",
    "img": true,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "2024",
+   "tracks": [
+    "Sherpa",
+    "Tohogd",
+    "Tamebsz",
+    "Ababa Hotel",
+    "Sahardnieh",
+    "L'Aberek"
+   ]
   },
   {
    "id": 25,
@@ -299,7 +627,16 @@
    "stock": 1,
    "bg": "#ebe2d0",
    "img": true,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "2026",
+   "tracks": [
+    "Fabienk",
+    "Mata Zyklek",
+    "Sarniezz",
+    "Utzp",
+    "Yor Zarad",
+    "Angor"
+   ]
   },
   {
    "id": 26,
@@ -311,7 +648,22 @@
    "stock": 3,
    "bg": "#d7e1e5",
    "img": true,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "2026",
+   "tracks": [
+    "Ritual",
+    "Perfect Daughter",
+    "Everything’s Falling",
+    "Why Do You Like It When I Cry?",
+    "Bite My Tongue",
+    "Kill Or Be Killed",
+    "Ego",
+    "Bloodsport",
+    "Break",
+    "Bruises",
+    "Waste Your Time On Me",
+    "Kerosene"
+   ]
   },
   {
    "id": 27,
@@ -323,7 +675,18 @@
    "stock": 1,
    "bg": "#301b23",
    "img": true,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "2026",
+   "tracks": [
+    "One of These Days",
+    "Wot's...Uh the Deal",
+    "Money",
+    "Another Brick in the Wall, Pt. 2",
+    "Wish You Were Here",
+    "Time",
+    "Comfortably Numb",
+    "Pigs on the Wing"
+   ]
   },
   {
    "id": 28,
@@ -335,7 +698,27 @@
    "stock": 1,
    "bg": "#252711",
    "img": true,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "2025",
+   "tracks": [
+    "Disease",
+    "Abracadabra",
+    "Garden Of Eden",
+    "Perfect Celebrity",
+    "Can’t Stop the High",
+    "Vanish Into You",
+    "Killah",
+    "Zombieboy",
+    "The Dead Dance",
+    "LoveDrug",
+    "How Bad Do U Want Me",
+    "Don't Call Tonight",
+    "Kill For Love",
+    "Shadow Of A Man",
+    "The Beast",
+    "Blade Of Grass",
+    "Die With A Smile"
+   ]
   },
   {
    "id": 29,
@@ -347,7 +730,23 @@
    "stock": 1,
    "bg": "#d7e1ea",
    "img": true,
-   "nuevo": false
+   "nuevo": false,
+   "anio": "2026",
+   "tracks": [
+    "drop dead",
+    "stupid song",
+    "honeybee",
+    "maggots for brains",
+    "u + me = <3",
+    "my way",
+    "purple",
+    "the cure",
+    "begged",
+    "what’s wrong with me",
+    "less",
+    "expectations",
+    "cigarette smoke"
+   ]
   }
  ]
 }
