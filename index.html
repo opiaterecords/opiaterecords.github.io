@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opiate Records · Catálogo</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Opiate Records">
+<meta property="og:title" content="Opiate Records · Catálogo">
+<meta property="og:description" content="Embrace the desire to feel the rhythm and feel connected.">
+<meta property="og:url" content="https://opiaterecords.github.io/">
+<meta property="og:image" content="https://opiaterecords.github.io/thumb.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ece5d6">
+
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<meta name="description" content="Embrace the desire to feel the rhythm and feel connected.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap">
+<style>
+/* VOICE: tienda de discos independiente, directa y cálida, sin adornos.
+   IDEA: hojear una caja (crate) de vinilos en la tienda; el muro es la pared de novedades.
+   PICTURE: las portadas reales de Opiate en primer plano, el fondo toma el color del disco.
+   COLOUR and TYPE: el color de cada portada como campo dominante, tinta casi negra o hueso. Nombre tachado como en Instagram. Inter + Helvetica/Arial.
+   LAYOUT: barra superior, caja a pantalla completa en móvil, ficha del disco abajo; muro en cuadrícula con filtros. */
+:root{color-scheme:light dark;--bg:#ece5d6;--ink:#141210;--muted:rgba(20,18,16,.62);--line:rgba(20,18,16,.14);--card:rgba(245,245,244,.75);--accent:#141210;--sold:#8a8580}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Inter,"Helvetica Neue",Helvetica,Arial,Calibri,sans-serif;overflow-x:clip;transition:background-color .5s ease,color .3s ease;min-height:100vh;-webkit-font-smoothing:antialiased}
+body.dark{--ink:#f4efe6;--muted:rgba(244,239,230,.68);--line:rgba(244,239,230,.18);--card:rgba(0,0,0,.28)}
+button{font:inherit;color:inherit}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;padding:12px max(4vw,14px);background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand{margin-right:auto;line-height:1}
+.logo{display:block;margin:0;width:170px;aspect-ratio:628/193;background:var(--ink);-webkit-mask:url(logo_full.png) left center/contain no-repeat;mask:url(logo_full.png) left center/contain no-repeat}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.strike{display:inline-block;margin:0;font-weight:800;font-size:21px;letter-spacing:-.03em;line-height:1.1;text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:currentColor}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.brand small{display:block;font-weight:500;font-style:italic;font-size:12px;color:var(--muted);margin-top:4px;max-width:34ch;line-height:1.3}
+.iglink{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;margin-right:8px;color:var(--ink);border-radius:999px;opacity:.85}
+.iglink:hover{opacity:1;background:color-mix(in srgb,var(--ink) 8%,transparent)}
+.iglink:focus-visible{outline:3px solid currentColor;outline-offset:2px}
+.seg{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--card)}
+.seg button{border:0;background:none;padding:8px 14px;border-radius:999px;font-weight:600;font-size:14px;cursor:pointer;min-height:38px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.view[hidden]{display:none}
+/* Crate */
+.crate{position:relative;padding:18px 0 8px}
+.rail{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px calc(50% - min(31vw,200px));scrollbar-width:none;perspective:1200px;outline:none}
+.rail::-webkit-scrollbar{display:none}
+.slot{flex:0 0 min(62vw,400px);scroll-snap-align:center;display:flex;justify-content:center;padding:0 6px}
+.rec{width:100%;aspect-ratio:1;border-radius:6px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28),0 2px 6px rgba(0,0,0,.18);transform-origin:50% 100%;will-change:transform;cursor:pointer;background:#ddd;border:0;padding:0;display:block}
+.rec img{width:100%;height:100%;object-fit:cover;display:block}
+.nav{position:absolute;top:50%;transform:translateY(-60%);width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-size:22px;cursor:pointer;display:grid;place-items:center;backdrop-filter:blur(6px)}
+.nav.prev{left:max(2vw,8px)}.nav.next{right:max(2vw,8px)}
+.info{max-width:560px;margin:0 auto;padding:8px max(5vw,18px) 34px;text-align:center}
+.artist{font-size:14px;font-weight:600;color:var(--muted);margin:0}
+.title{font-size:clamp(26px,6.5vw,40px);font-weight:800;letter-spacing:-.035em;line-height:1.05;margin:2px 0 6px;text-wrap:balance}
+.ed{font-size:14px;color:var(--muted);margin:0 0 14px}
+.row{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap}
+.price{font-size:22px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+.tag{font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
+.tag.last{background:var(--ink);color:var(--bg);border-color:transparent}
+.tag.out{background:var(--sold);color:#fff;border-color:transparent}
+.dm{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:16px;min-height:50px;padding:0 24px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:16px}
+.dm:focus-visible,.seg button:focus-visible,.chip:focus-visible,.nav:focus-visible,.tile:focus-visible,.rec:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:16px}.btns .dm{margin-top:0}
+.dm.wa{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.how{font-size:13px;color:var(--muted);margin:12px 0 0}
+.tag.new{background:transparent;border:1.5px solid var(--ink);font-weight:800}
+.dm[aria-disabled=true]{opacity:.45;pointer-events:none}
+.count{font-size:13px;color:var(--muted);margin-top:14px}
+/* Muro */
+.wall{padding:16px max(4vw,14px) 40px;max-width:1240px;margin:0 auto}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;cursor:pointer;min-height:40px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.q{flex:1 1 180px;min-height:42px;border:1px solid var(--line);border-radius:999px;padding:0 16px;font:inherit;font-size:16px;background:var(--card);color:var(--ink)}
+.sort{min-height:42px;border:1px solid var(--line);border-radius:999px;padding:0 12px;font:inherit;font-size:14px;background:var(--card);color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(44vw,200px),1fr));gap:18px 14px}
+.tile{border:0;background:none;padding:0;text-align:left;cursor:pointer}
+.tile .cov{aspect-ratio:1;border-radius:5px;overflow:hidden;box-shadow:0 8px 18px rgba(0,0,0,.18);position:relative;background:#ccc}
+.tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+.tile:hover img{transform:scale(1.04)}
+.tile .b{position:absolute;right:8px;top:8px}
+.tile .a{font-size:12px;color:var(--muted);margin-top:8px;font-weight:600}
+.tile .t{font-size:15px;font-weight:700;line-height:1.2;letter-spacing:-.01em}
+.tile .p{font-size:14px;font-weight:700;margin-top:2px}
+.tile.sold .cov{filter:grayscale(1);opacity:.6}
+.empty{padding:40px 0;text-align:center;color:var(--muted)}
+.ph{width:100%;height:100%;display:grid;place-items:center;background:radial-gradient(circle,#2b2b2b 0 14%,#111 15% 60%,#1d1d1d 61% 62%,#111 63%);color:#bbb;font-weight:700;font-size:13px;text-align:center;padding:20%}
+/* Ficha */
+.sheet{position:fixed;inset:0;z-index:40;display:grid;place-items:end center;background:rgba(0,0,0,.5)}
+.sheet[hidden]{display:none}
+.panel{width:min(100%,560px);max-height:92vh;overflow:auto;background:var(--pbg,#f4efe6);color:var(--pink,#141210);border-radius:18px 18px 0 0;padding:18px 20px 26px;position:relative}
+@media(min-width:700px){.sheet{place-items:center}.panel{border-radius:18px}}
+.sheet .vid{position:relative;z-index:2;display:block;width:auto;max-width:100%;height:min(58vh,560px);aspect-ratio:9/16;margin:6px auto 14px;border-radius:10px;box-shadow:0 14px 30px rgba(0,0,0,.35);background:#000;object-fit:cover}
+.panel .cov{position:relative;width:min(100%,380px);margin:6px auto 14px;aspect-ratio:1}
+.panel .cov img,.panel .cov .ph{position:relative;z-index:2;width:100%;height:100%;object-fit:cover;border-radius:6px;box-shadow:0 14px 30px rgba(0,0,0,.3)}
+.close{position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.08);font-size:22px;cursor:pointer;z-index:3}
+.panel .info{padding:0}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#141210;color:#f4efe6;padding:12px 18px;border-radius:12px;font-size:14px;z-index:60;max-width:90vw;text-align:center;opacity:0;pointer-events:none;transition:opacity .25s}
+.toast.on{opacity:1}
+.foot{text-align:center;font-size:13px;color:var(--muted);padding:8px 16px 30px}
+.foot a{color:inherit;font-weight:700}
+.foot .strike{font-size:22px}
+.motto{font-style:italic;margin:4px 0 10px;font-size:14px}
+@media(max-width:600px){.logo{width:140px}.strike{font-size:19px}.nav{display:none}.seg button{padding:8px 11px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><h1 class="logo" role="img" aria-label="Opiate Records"><span class="sr">Opiate Records</span></h1></div>
+<a class="iglink" href="https://instagram.com/opiate_records" target="_blank" rel="noopener" aria-label="Instagram @opiate_records"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="0.9" fill="currentColor" stroke="none"/></svg></a>
+  <div class="seg" role="group" aria-label="Vista">
+    <button id="b-crate" aria-pressed="true">Caja</button>
+    <button id="b-muro" aria-pressed="false">Muro</button>
+  </div>
+</header>
+
+<main>
+  <section id="v-crate" class="view crate" aria-label="Hojea la caja">
+    <div class="rail" id="rail" tabindex="0" aria-label="Discos, desliza para hojear"></div>
+    <button class="nav prev" id="prev" aria-label="Disco anterior">‹</button>
+    <button class="nav next" id="next" aria-label="Disco siguiente">›</button>
+    <div class="info" id="cur"></div>
+  </section>
+
+  <section id="v-muro" class="view wall" hidden aria-label="Muro de discos">
+    <div class="filters">
+      <input class="q" id="q" type="search" placeholder="Busca artista o disco" aria-label="Buscar">
+      <select class="sort" id="sort" aria-label="Ordenar">
+        <option value="az">Artista A–Z</option>
+        <option value="lo">Precio: menor a mayor</option>
+        <option value="hi">Precio: mayor a menor</option>
+      </select>
+    </div>
+    <div class="filters" id="genres"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+</main>
+<div class="foot"><span class="strike">opiate records</span><p class="motto">Embrace the desire to feel the rhythm and feel connected.</p><p style="margin:0 auto 8px;max-width:46ch"><b>Cómo comprar:</b> escríbenos por <a href="https://ig.me/m/opiate_records">Instagram (@opiate_records)</a> o por <a href="https://wa.me/524422498294">WhatsApp (+52 442 249 8294)</a> con el disco que quieres. Pago por transferencia o link de Mercado Pago. Envíos a todo México; el envío corre por cuenta del cliente.</p><p style="margin:0">Precios en pesos mexicanos.</p></div>
+
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-label="Ficha del disco">
+  <div class="panel" id="panel"><button class="close" id="close" aria-label="Cerrar">×</button><div id="pc"></div></div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(DATA=>{
+const IG='https://ig.me/m/opiate_records';const WA='524422498294';
+const msgOf=d=>`Hola, me interesa el vinilo ${d.artist} – ${d.title} (${d.ed}) de $${d.price.toLocaleString('es-MX')} MXN. ¿Sigue disponible?`;
+const waLink=d=>`https://wa.me/${WA}?text=${encodeURIComponent(msgOf(d))}`;
+const D=DATA.discos.map(d=>({...d,bg:d.bg||'#d9d4cc',img:d.img&&d.stock>0?`img/${String(d.id).padStart(2,'0')}.jpg`:''}));
+const avail=D.filter(d=>d.stock>0).sort((a,b)=>(b.nuevo?1:0)-(a.nuevo?1:0));
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=>'$'+n.toLocaleString('es-MX')+' MXN';
+const dark=hex=>{const n=parseInt(hex.slice(1),16),r=n>>16,g=n>>8&255,b=n&255;return (0.299*r+0.587*g+0.114*b)<140};
+const cover=d=>d.img?`<img src="${d.img}" alt="${esc(d.artist+' – '+d.title)}" loading="lazy">`:`<div class="ph">${esc(d.title)}<br>Agotado</div>`;
+const badge=d=>(d.nuevo&&d.stock>0?'<span class="tag new">Nuevo</span>':'')+(d.stock===0?'<span class="tag out">Agotado</span>':d.stock===1?'<span class="tag last">Última pieza</span>':`<span class="tag">${d.stock} disponibles</span>`);
+const infoHTML=d=>`<p class="artist">${esc(d.artist)}</p><h2 class="title">${esc(d.title)}</h2><p class="ed">${esc(d.ed)} · ${esc(d.genre)}</p>
+<div class="row"><span class="price">${money(d.price)}</span>${badge(d)}</div>
+<div class="btns"><a class="dm" href="${IG}" data-id="${d.id}" ${d.stock===0?'aria-disabled="true"':''}>Pedir por Instagram</a><a class="dm wa" href="${waLink(d)}" ${d.stock===0?'aria-disabled="true"':''}>Pedir por WhatsApp</a></div><p class="how">Pago por transferencia o link de Mercado Pago · Envío a todo México (costo aparte)</p>`;
+const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),3800)};
+const setTheme=hex=>{document.body.style.backgroundColor=hex;document.documentElement.style.setProperty('--bg',hex);document.body.classList.toggle('dark',dark(hex))};
+
+/* Caja */
+const rail=$('#rail');
+rail.innerHTML=avail.map((d,i)=>`<div class="slot"><button class="rec" data-i="${i}" aria-label="${esc(d.artist+' – '+d.title)}">${cover(d)}</button></div>`).join('');
+const slots=[...rail.children];let cur=-1;
+function frame(){
+  const r=rail.getBoundingClientRect(),c=r.left+r.width/2;let best=0,bd=1e9;
+  slots.forEach((s,i)=>{const b=s.getBoundingClientRect(),m=b.left+b.width/2,off=(m-c)/b.width,a=Math.abs(off);
+    if(a<bd){bd=a;best=i}
+    const rec=s.firstElementChild,cl=Math.max(-2.2,Math.min(2.2,off));
+    rec.style.transform=`translateZ(${-Math.min(a,2)*120}px) rotateY(${-cl*28}deg) rotateX(${Math.min(a,1.5)*6}deg) scale(${1-Math.min(a,2)*.12})`;
+    rec.style.opacity=String(1-Math.min(a,2.5)*.22);s.style.zIndex=String(100-Math.round(a*10));});
+  if(best!==cur){cur=best;const d=avail[cur];$('#cur').innerHTML=infoHTML(d)+`<p class="count">${cur+1} de ${avail.length} discos en la caja</p>`;if(!$('#v-crate').hidden)setTheme(d.bg)}
+}
+let raf=0;rail.addEventListener('scroll',()=>{cancelAnimationFrame(raf);raf=requestAnimationFrame(frame)},{passive:true});
+const go=i=>{i=Math.max(0,Math.min(avail.length-1,i));slots[i].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',inline:'center',block:'nearest'})};
+$('#prev').addEventListener('click',()=>go(cur-1));$('#next').addEventListener('click',()=>go(cur+1));
+rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}});
+rail.addEventListener('click',e=>{const b=e.target.closest('.rec');if(!b)return;const i=+b.dataset.i;if(i!==cur)go(i);else openSheet(avail[i].id)});
+new ResizeObserver(frame).observe(rail);
+
+/* Muro */
+const G=['Todos',...(D.some(d=>d.nuevo&&d.stock>0)?['Nuevo']:[]),'Metal','Rock','Pop','Latino','Indie','Agotados'];let g='Todos';
+$('#genres').innerHTML=G.map(x=>`<button class="chip" data-g="${x}" aria-pressed="${x==='Todos'}">${x}</button>`).join('');
+$('#genres').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;g=b.dataset.g;document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',String(c===b)));renderWall()});
+$('#q').addEventListener('input',renderWall);$('#sort').addEventListener('change',renderWall);
+function renderWall(){
+  const q=$('#q').value.trim().toLowerCase(),s=$('#sort').value;
+  let x=D.filter(d=>g==='Agotados'?d.stock===0:g==='Nuevo'?(d.nuevo&&d.stock>0):(d.stock>0&&(g==='Todos'||d.genre===g)));
+  if(q)x=x.filter(d=>(d.artist+' '+d.title).toLowerCase().includes(q));
+  x.sort(s==='lo'?(a,b)=>a.price-b.price:s==='hi'?(a,b)=>b.price-a.price:(a,b)=>a.artist.localeCompare(b.artist)||a.title.localeCompare(b.title));
+  $('#grid').innerHTML=x.length?x.map(d=>`<button class="tile${d.stock?'':' sold'}" data-id="${d.id}"><div class="cov">${d.img?`<img src="img/w/${String(d.id).padStart(2,'0')}.jpg" alt="${esc(d.artist+' – '+d.title)}" loading="lazy">`:cover(d)}${d.stock<=1?`<span class="b">${badge(d)}</span>`:''}</div><div class="a">${esc(d.artist)}</div><div class="t">${esc(d.title)}</div><div class="p">${money(d.price)}</div></button>`).join(''):'<p class="empty">No hay discos con ese filtro.</p>';
+}
+$('#grid').addEventListener('click',e=>{const t=e.target.closest('.tile');if(t)openSheet(+t.dataset.id)});
+
+/* Ficha */
+let lastFocus=null;
+function openSheet(id){const d=D.find(x=>x.id===id);if(!d)return;lastFocus=document.activeElement;
+  const p=$('#panel');p.style.setProperty('--pbg',d.bg);p.style.setProperty('--pink',dark(d.bg)?'#f4efe6':'#141210');
+  p.style.setProperty('--muted',dark(d.bg)?'rgba(244,239,230,.7)':'rgba(20,18,16,.62)');p.style.setProperty('--ink',dark(d.bg)?'#f4efe6':'#141210');p.style.setProperty('--bg',d.bg);p.style.setProperty('--line',dark(d.bg)?'rgba(244,239,230,.2)':'rgba(20,18,16,.14)');
+  $('#pc').innerHTML=`<div class="cov">${cover(d)}</div><div class="info">${infoHTML(d)}</div>`;
+  $('#sheet').hidden=false;$('#close').focus();try{history.replaceState(null,'','#disco-'+id)}catch(e){}}
+function closeSheet(){$('#sheet').hidden=true;$('#pc').innerHTML='';try{history.replaceState(null,'',$('#v-muro').hidden?'#caja':'#muro')}catch(e){}if(lastFocus)lastFocus.focus()}
+$('#close').addEventListener('click',closeSheet);$('#sheet').addEventListener('click',e=>{if(e.target.id==='sheet')closeSheet()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#sheet').hidden)closeSheet()});
+
+/* DM: copia el mensaje y abre Instagram */
+document.addEventListener('click',e=>{const a=e.target.closest('a.dm:not(.wa)');if(!a)return;const d=D.find(x=>x.id===+a.dataset.id);if(!d)return;
+  const msg=msgOf(d);
+  try{navigator.clipboard.writeText(msg).then(()=>toast('Mensaje copiado. Pégalo en el chat de Instagram.'),()=>toast('Escríbenos: '+msg))}catch(err){toast('Escríbenos: '+msg)}});
+
+/* Vistas */
+function show(v){const m=v==='muro';window.scrollTo(0,0);$('#v-crate').hidden=m;$('#v-muro').hidden=!m;$('#b-crate').setAttribute('aria-pressed',String(!m));$('#b-muro').setAttribute('aria-pressed',String(m));
+  if(m){setTheme('#ffffff');renderWall()}else{cur=-1;frame()}}
+$('#b-crate').addEventListener('click',()=>{show('caja');try{history.replaceState(null,'','#caja')}catch(e){}});
+$('#b-muro').addEventListener('click',()=>{show('muro');try{history.replaceState(null,'','#muro')}catch(e){}});
+function route(){const h=location.hash.slice(1);const m=h.match(/^disco-(\d+)$/);
+  if(h==='muro')show('muro');else show('caja');
+  if(m){const id=+m[1],i=avail.findIndex(d=>d.id===id);if(i>=0)requestAnimationFrame(()=>go(i));openSheet(id)}}
+window.addEventListener('hashchange',route);
+renderWall();route();requestAnimationFrame(frame);
+}).catch(()=>{const c=document.getElementById('cur');if(c)c.textContent='No se pudo cargar el catálogo. Recarga la página.'});
+</script>
+</body>
+</html>
