@@ -172,7 +172,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const money=n=>'$'+n.toLocaleString('es-MX')+' MXN';
 const dark=hex=>{const n=parseInt(hex.slice(1),16),r=n>>16,g=n>>8&255,b=n&255;return (0.299*r+0.587*g+0.114*b)<140};
 const cover=d=>d.img?`<img src="${d.img}" alt="${esc(d.artist+' – '+d.title)}" loading="lazy">`:`<div class="ph">${esc(d.title)}<br>Agotado</div>`;
-const badge=d=>(d.nuevo&&d.stock>0?'<span class="tag new">Nuevo</span>':'')+(d.stock===0?'<span class="tag out">Agotado</span>':d.stock===1?'<span class="tag last">Última pieza</span>':`<span class="tag">${d.stock} disponibles</span>`);
+const badge=d=>(d.nuevo&&d.stock>0?'<span class="tag new">Nuevo</span>':'')+(d.stock===0?'<span class="tag out">Agotado</span>':d.stock===1?'<span class="tag last">Última pieza</span>':'');
 const infoHTML=d=>`<p class="artist">${esc(d.artist)}</p><h2 class="title">${esc(d.title)}</h2><p class="ed">${esc(d.ed)} · ${esc(d.genre)}</p>
 <div class="row"><span class="price">${money(d.price)}</span>${badge(d)}</div>
 <div class="btns"><a class="dm" href="${IG}" data-id="${d.id}" ${d.stock===0?'aria-disabled="true"':''}>Pedir por Instagram</a><a class="dm wa" href="${waLink(d)}" ${d.stock===0?'aria-disabled="true"':''}>Pedir por WhatsApp</a></div><p class="how">Pago por transferencia o link de Mercado Pago · Envío a todo México (costo aparte)</p>`;
