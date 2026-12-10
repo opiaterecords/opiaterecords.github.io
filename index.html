@@ -90,7 +90,7 @@ button{font:inherit;color:inherit}
 .tile .a{font-size:12px;color:var(--muted);margin-top:8px;font-weight:600}
 .tile .t{font-size:15px;font-weight:700;line-height:1.2;letter-spacing:-.01em}
 .tile .p{font-size:14px;font-weight:700;margin-top:2px}
-.tile.sold .cov{filter:grayscale(1);opacity:.6}
+.tile.sold .cov,.slot.sold .rec{filter:grayscale(1);opacity:.6}
 .empty{padding:40px 0;text-align:center;color:var(--muted)}
 .ph{width:100%;height:100%;display:grid;place-items:center;background:radial-gradient(circle,#2b2b2b 0 14%,#111 15% 60%,#1d1d1d 61% 62%,#111 63%);color:#bbb;font-weight:700;font-size:13px;text-align:center;padding:20%}
 /* Ficha */
@@ -165,8 +165,8 @@ fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(DATA=>{
 const IG='https://ig.me/m/opiate_records';const WA='524422498294';
 const msgOf=d=>`Hola, me interesa el vinilo ${d.artist} – ${d.title} (${d.ed}) de $${d.price.toLocaleString('es-MX')} MXN. ¿Sigue disponible?`;
 const waLink=d=>`https://wa.me/${WA}?text=${encodeURIComponent(msgOf(d))}`;
-const D=DATA.discos.map(d=>({...d,bg:d.bg||'#d9d4cc',img:d.img&&d.stock>0?`img/${String(d.id).padStart(2,'0')}.jpg`:''}));
-const avail=D.filter(d=>d.stock>0).sort((a,b)=>(b.nuevo?1:0)-(a.nuevo?1:0));
+const D=DATA.discos.map(d=>({...d,bg:d.bg||'#d9d4cc',img:d.img?`img/${String(d.id).padStart(2,'0')}.jpg`:''}));
+const rank=d=>d.stock>0?(d.nuevo?0:1):2;const avail=[...D].sort((a,b)=>rank(a)-rank(b));
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const money=n=>'$'+n.toLocaleString('es-MX')+' MXN';
@@ -186,7 +186,7 @@ const setTheme=hex=>{document.body.style.backgroundColor=hex;document.documentEl
 
 /* Caja */
 const rail=$('#rail');
-rail.innerHTML=avail.map((d,i)=>`<div class="slot"><button class="rec" data-i="${i}" aria-label="${esc(d.artist+' – '+d.title)}">${cover(d)}</button></div>`).join('');
+rail.innerHTML=avail.map((d,i)=>`<div class="slot${d.stock?'':' sold'}"><button class="rec" data-i="${i}" aria-label="${esc(d.artist+' – '+d.title)}">${cover(d)}</button></div>`).join('');
 const slots=[...rail.children];let cur=-1;
 function frame(){
   const r=rail.getBoundingClientRect(),c=r.left+r.width/2;let best=0,bd=1e9;
@@ -211,9 +211,9 @@ $('#genres').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!
 $('#q').addEventListener('input',renderWall);$('#sort').addEventListener('change',renderWall);
 function renderWall(){
   const q=$('#q').value.trim().toLowerCase(),s=$('#sort').value;
-  let x=D.filter(d=>g==='Agotados'?d.stock===0:g==='Nuevo'?(d.nuevo&&d.stock>0):(d.stock>0&&(g==='Todos'||d.genre===g)));
+  let x=D.filter(d=>g==='Agotados'?d.stock===0:g==='Nuevo'?(d.nuevo&&d.stock>0):(g==='Todos'||d.genre===g)).sort((a,b)=>rank(a)-rank(b));
   if(q)x=x.filter(d=>(d.artist+' '+d.title).toLowerCase().includes(q));
-  x.sort(s==='lo'?(a,b)=>a.price-b.price:s==='hi'?(a,b)=>b.price-a.price:(a,b)=>a.artist.localeCompare(b.artist)||a.title.localeCompare(b.title));
+  {const c=s==='lo'?(a,b)=>a.price-b.price:s==='hi'?(a,b)=>b.price-a.price:(a,b)=>a.artist.localeCompare(b.artist)||a.title.localeCompare(b.title);x.sort((a,b)=>((a.stock>0?0:1)-(b.stock>0?0:1))||c(a,b))}
   $('#grid').innerHTML=x.length?x.map(d=>`<button class="tile${d.stock?'':' sold'}" data-id="${d.id}"><div class="cov">${d.img?`<img src="img/w/${String(d.id).padStart(2,'0')}.jpg" alt="${esc(d.artist+' – '+d.title)}" loading="lazy">`:cover(d)}${d.stock<=1?`<span class="b">${badge(d)}</span>`:''}</div><div class="a">${esc(d.artist)}</div><div class="t">${esc(d.title)}</div><div class="p">${money(d.price)}</div></button>`).join(''):'<p class="empty">No hay discos con ese filtro.</p>';
 }
 $('#grid').addEventListener('click',e=>{const t=e.target.closest('.tile');if(t)openSheet(+t.dataset.id)});
