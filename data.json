@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01",
+ "actualizado": "2026-12-10",
  "discos": [
   {
    "id": 1,
@@ -225,7 +225,7 @@
    "ed": "2LP 10 aniversario “Surge”",
    "genre": "Metal",
    "price": 1999,
-   "stock": 1,
+   "stock": 0,
    "bg": "#dce3cf",
    "img": true,
    "nuevo": false,
