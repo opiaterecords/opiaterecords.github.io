@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-17",
  "discos": [
   {
    "id": 1,
@@ -523,7 +523,7 @@
    "ed": "2LP importado",
    "genre": "Latino",
    "price": 2649,
-   "stock": 1,
+   "stock": 0,
    "bg": "#e7dfca",
    "img": true,
    "nuevo": false,
@@ -596,7 +596,7 @@
    "ed": "LP indie red",
    "genre": "Pop",
    "price": 1799,
-   "stock": 1,
+   "stock": 0,
    "bg": "#3c0f12",
    "img": true,
    "nuevo": false,
@@ -779,7 +779,7 @@
    "ed": "LP “Sticky Sweet” hot pink",
    "genre": "Pop",
    "price": 1799,
-   "stock": 1,
+   "stock": 0,
    "bg": "#d7e1ea",
    "img": true,
    "nuevo": false,
